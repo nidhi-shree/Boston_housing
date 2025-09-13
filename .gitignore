@@ -1,0 +1,17 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# Ignore virtual environment
+.venv/
+
+# Ignore IDE settings
+.idea/
+
+# Ignore Python cache
+__pycache__/
+
+# Ignore data and model artifacts
+*.csv
+*.pkl
+*.json
